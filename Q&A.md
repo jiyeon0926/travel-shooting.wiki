@@ -30,3 +30,8 @@ Redisson의 RLock을 사용하면 쉽게 분산 락을 구현할 수 있고, 여
 # Q5. 어떤 배포 방법을 선택했나요?
 GitHub Action을 이용한 CI/CD 방법을 선택했습니다. <br>
 배포 과정에서 Docker와 AWS EC2를 사용합니다.
+
+# Q6. JavaMailSender를 사용한 이유가 무엇인가요?
+Spring Boot의 자동 구성 기능이기 때문에 최소한의 설정으로 이메일 서비스를 구축할 수 있고, Thymeleaf 템플릿 엔진과 쉽게 통합하여 동적 이메일 내용 생성이 가능해서 JavaMailSender를 사용하였습니다. <br><br>
+
+이외에도 SMTP, POP3, IMAP 등 다양한 이메일 프로토콜을 지원하고, 대량의 이메일을 비동기적으로 전송할 수 있는 기능을 제공한다는 장점이 있습니다.
