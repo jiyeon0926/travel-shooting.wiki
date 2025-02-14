@@ -8,7 +8,7 @@
 
 👉 [레저/티켓 예약](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%98%88%EC%95%BD)
 
-👉 [결제]()
+👉 [결제](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EA%B2%B0%EC%A0%9C)
 
 👉 [포스터]()
 
