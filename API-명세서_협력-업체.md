@@ -153,7 +153,7 @@
 
 ## Request
 - Method : DELETE
-- URL : /partners/companies/{companyId}
+- URL : /admins/companies/{companyId}
 - Content-Type : -
 - Authorization : accessToken
 
