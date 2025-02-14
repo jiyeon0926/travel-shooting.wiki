@@ -83,3 +83,22 @@
     }
 }
 ```
+
+# 일정 삭제
+
+## Request
+- Method : DELETE
+- URL : /partners/products/{productId}/parts/{partId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+|403 Forbidden|실패|
+
+```
+레저/티켓 일정 삭제 완료
+```
