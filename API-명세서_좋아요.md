@@ -7,11 +7,11 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|404 Not Found|
 
 ```
 좋아요를 눌렀습니다.
@@ -26,11 +26,11 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|404 Not Found|
 
 ```
 좋아요를 취소 했습니다.
@@ -45,11 +45,11 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|404 Not Found|
 
 ```
 {
