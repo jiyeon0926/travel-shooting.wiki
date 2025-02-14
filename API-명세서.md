@@ -18,7 +18,7 @@
 
 👉 [신고]()
 
-👉 [맛집]()
+👉 [맛집](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EB%A7%9B%EC%A7%91)
 
 👉 [장소](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%9E%A5%EC%86%8C)
 
