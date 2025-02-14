@@ -164,3 +164,32 @@
 ```
 비밀번호 변경 완료
 ```
+
+# 비밀번호 변경
+
+## Request
+- Method : DELETE
+- URL : /users/{userId}
+- Content-Type : application/json
+- Authorization : accessToken
+
+|필드명|타입|필수 여부|설명|
+|---|---|---|---|
+|password|String|Y|비밀번호 인증 후 회원탈퇴|
+
+```
+{
+    "password": "User123@"
+}
+```
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|400 Bad Request|실패|
+|401 Unauthorized|실패|
+
+```
+회원 탈퇴 성공
+```
