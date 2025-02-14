@@ -2,21 +2,29 @@
 
 ## Request
 - Method : POST
-- URL : /products/{productId}/reservations
+- URL : /posters
 - Content-Type : application/json
 - Authorization : accessToken
 
 |필드명|타입|필수 여부|설명|
 |---|---|---|---|
-|partId|Long|Y|일정 아이디|
-|reservationDate|LocalDate|Y|예약 날짜|
-|headCount|Integer|Y|예약 인원|
+|paymentId|Long|Y|결제 아이디|
+|expenses|Integer|Y|여행 경비|
+|restaurantId|Long|N|맛집 아이디|
+|title|String|Y|제목|
+|content|String|Y|내용|
+|travelStartAt|LocalDateTime|Y|여행 시작 날짜|
+|travelEndAt|LocalDateTime|Y|여행 종료 날짜|
 
 ```
 {
-    "partId": 1,
-    "reservationDate": "2025-02-15",
-    "headCount": 3
+    "paymentId": 4,
+    "expenses": 150000,
+    "restaurantId": 1,
+    "title": "백엔드 직무 체험 후기",
+    "content": "Spring Boot를 사용해 가벼운 웹 사이트를 만들었습니다. 백엔드 직무 체험 이외 다른 직무 체험도 많으니 취준생 친구와 같이 경험해보면 좋을 것 같아요! IT 체험 코스로 추천합니다👍",
+    "travelStartAt": "2025-02-14T00:00:00",
+    "travelEndAt": "2025-02-15T00:00:00"
 }
 ```
 
@@ -30,18 +38,20 @@
 
 ```
 {
-    "message": "레저/티켓 예약 신청 완료",
+    "message": "포스터 생성 완료",
     "data": {
         "id": 1,
         "userId": 4,
-        "productId": 1,
-        "partId": 1,
-        "reservationDate": "2025-02-15",
-        "headCount": 3,
-        "totalPrice": 90000,
-        "status": "PENDING",
-        "createdAt": "2025-02-14T19:28:01.767667",
-        "updatedAt": "2025-02-14T19:28:01.767667"
+        "restaurantId": 1,
+        "paymentId": 4,
+        "expenses": 150000,
+        "title": "백엔드 직무 체험 후기",
+        "content": "Spring Boot를 사용해 가벼운 웹 사이트를 만들었습니다. 백엔드 직무 체험 이외 다른 직무 체험도 많으니 취준생 친구와 같이 경험해보면 좋을 것 같아요! IT 체험 코스로 추천합니다👍",
+        "travelStartAt": "2025-02-14T00:00:00",
+        "travelEndAt": "2025-02-15T00:00:00",
+        "likes": 0,
+        "createdAt": "2025-02-15T22:08:10.2267438",
+        "updatedAt": "2025-02-15T22:08:10.2267438"
     }
 }
 ```
