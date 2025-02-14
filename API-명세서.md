@@ -102,3 +102,17 @@
     }
 }
 ```
+
+# 로그아웃
+
+**Request**
+- Method : POST
+- URL : /users/logout
+- Content-Type : -
+- Authorization : accessToken 필요
+
+**Response**
+- 상태코드 : 200 OK, 401 Unauthorized
+```
+로그아웃 되었습니다.
+```
