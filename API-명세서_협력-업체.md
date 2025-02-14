@@ -87,7 +87,7 @@
 ## Request
 - Method : GET
 - URL : /partners/companies
-- Content-Type : application/json
+- Content-Type : -
 - Authorization : accessToken
 
 ## Response
@@ -117,5 +117,34 @@
             "updatedAt": "2025-02-14 15:51"
         }
     ]
+}
+```
+
+# 업체 단건 조회
+
+## Request
+- Method : GET
+- URL : /partners/companies/{companyId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+
+```
+{
+    "message": "업체 단건 조회 완료",
+    "data": {
+        "id": 1,
+        "userId": 1,
+        "name": "스파르타 컴퍼니",
+        "description": "개발자 체험",
+        "createdAt": "2025-02-14 15:32",
+        "updatedAt": "2025-02-14 15:52"
+    }
 }
 ```
