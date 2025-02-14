@@ -156,6 +156,15 @@
 - Content-Type : -
 - Authorization : -
 
+|파라미터|타입|필수 여부|설명|
+|---|---|---|---|
+|minExpenses|Integer|N|최소 예상 경비|
+|maxExpenses|Integer|N|최대 예상 경비|
+|travelStartAt|LocalDate|N|여행 시작 날짜|
+|travelEndAt|LocalDate|N|여행 종료 날짜|
+|days|Integer|N|여행 기간 (일)|
+|month|Integer|N|여행하는 월 (1 ~ 12)|
+
 ## Response
 |상태 코드|
 |---|
