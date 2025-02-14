@@ -197,3 +197,23 @@
     }
 }
 ```
+
+# 상품 삭제
+
+## Request
+- Method : GET
+- URL : /partners/companies/{companyId}/products/{productId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+|409 CONFLICT|실패|
+
+```
+레저/티켓 삭제 완료
+```
