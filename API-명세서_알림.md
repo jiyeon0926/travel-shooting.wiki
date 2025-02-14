@@ -7,10 +7,10 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
 
 ```
 {
