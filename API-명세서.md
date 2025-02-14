@@ -20,6 +20,6 @@
 
 👉 [맛집]()
 
-👉 [장소 검색]()
+👉 [장소](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%9E%A5%EC%86%8C)
 
 👉 [알림](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%95%8C%EB%A6%BC)
