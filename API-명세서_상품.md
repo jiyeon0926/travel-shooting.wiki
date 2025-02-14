@@ -51,3 +51,82 @@
     }
 }
 ```
+
+# 상품 전체 조회
+
+## Request
+- Method : GET
+- URL : /products
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+
+```
+{
+    "message": "레저/티켓 전체 조회 완료",
+    "data": [
+        {
+            "id": 1,
+            "companyId": 1,
+            "name": "백엔드 직무 체험",
+            "description": "백엔드 직무 체험",
+            "price": 20000,
+            "address": "서울 종로구 효자로 33",
+            "saleStartAt": "2025-01-30",
+            "saleEndAt": "2025-02-28",
+            "createdAt": "2025-02-14T16:21:32.629442",
+            "updatedAt": "2025-02-14T16:21:32.629442"
+        },
+        {
+            "id": 2,
+            "companyId": 1,
+            "name": "프론트엔드 직무 체험",
+            "description": "프론트엔드 직무 체험",
+            "price": 20000,
+            "address": "서울 종로구 효자로 33",
+            "saleStartAt": "2025-01-30",
+            "saleEndAt": "2025-02-28",
+            "createdAt": "2025-02-14T16:24:34.421935",
+            "updatedAt": "2025-02-14T16:24:34.421935"
+        }
+    ]
+}
+```
+
+# 상품 단건 조회
+
+## Request
+- Method : GET
+- URL : /companies/{companyId}/products/{productId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+
+```
+{
+    "message": "레저/티켓 단건 조회 완료",
+    "data": {
+        "id": 1,
+        "companyId": 1,
+        "name": "백엔드 직무 체험",
+        "description": "백엔드 직무 체험",
+        "price": 20000,
+        "address": "서울 종로구 효자로 33",
+        "saleStartAt": "2025-01-30",
+        "saleEndAt": "2025-02-28",
+        "createdAt": "2025-02-14T16:21:32.629442",
+        "updatedAt": "2025-02-14T16:21:32.629442",
+        "parts": []
+    }
+}
+```
