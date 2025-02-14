@@ -55,7 +55,24 @@
 |200 OK|성공|
 
 ```
-
+{
+    "message": "맛집 검색 완료",
+    "data": [
+        {
+            "id": 1,
+            "region": "경기도",
+            "city": "성남시",
+            "placeName": "두향",
+            "addressName": "경기도 성남시 분당구 정자동 225번지",
+            "roadAddressName": "경기도 성남시 분당구 불곡남로 5",
+            "phone": "031-718-3344",
+            "longitude": "127.1230194",
+            "latitude": "37.35892569",
+            "imageUrl": null,
+            "recommendCount": 1
+        }
+    ]
+}
 ```
 
 # 맛집 대표 이미지 저장
