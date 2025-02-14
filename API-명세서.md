@@ -22,4 +22,4 @@
 
 👉 [장소 검색]()
 
-👉 [알림]()
+👉 [알림](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%95%8C%EB%A6%BC)
