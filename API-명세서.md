@@ -91,7 +91,7 @@
 ```
 
 **Response**
-- 상태코드 : 200 OK, 400 Bad Request
+- 상태코드 : 200 OK, 400 Bad Request, 404 Not Found
 ```
 {
     "message": "로그인 완료",
