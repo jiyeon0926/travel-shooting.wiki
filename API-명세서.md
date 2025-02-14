@@ -14,7 +14,7 @@
 
 👉 [댓글](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EB%8C%93%EA%B8%80)
 
-👉 [좋아요]()
+👉 [좋아요](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%A2%8B%EC%95%84%EC%9A%94)
 
 👉 [신고]()
 
