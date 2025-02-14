@@ -12,7 +12,7 @@
 
 👉 [포스터](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%ED%8F%AC%EC%8A%A4%ED%84%B0)
 
-👉 [댓글]()
+👉 [댓글](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EB%8C%93%EA%B8%80)
 
 👉 [좋아요]()
 
