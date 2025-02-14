@@ -1,6 +1,6 @@
 # 사용자 회원가입
 
-Request
+**Request**
 - Method : POST
 - URL : /users/signup
 - Content-Type : multipart/form-data
@@ -19,7 +19,7 @@ Request
 }
 ```
 
-Response
+**Response**
 - 상태코드 : 201 Created, 400 Bad Request
 ```
 {
@@ -36,7 +36,7 @@ Response
 
 # 관리자 회원가입
 
-Request
+**Request**
 - Method : POST
 - URL : /admins
 - Content-Type : multipart/form-data
@@ -55,7 +55,7 @@ Request
 }
 ```
 
-Response
+**Response**
 - 상태코드 : 201 Created, 400 Bad Request
 ```
 {
