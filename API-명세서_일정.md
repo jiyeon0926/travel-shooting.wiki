@@ -21,13 +21,13 @@
 ```
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|201 Created|성공|
-|400 Bad Request|실패|
-|401 Unauthorized|실패|
-|403 Forbidden|실패|
-|409 CONFLICT|실패|
+|상태 코드|
+|---|
+|201 Created|
+|400 Bad Request|
+|401 Unauthorized|
+|403 Forbidden|
+|409 Conflict|
 
 ```
 {
@@ -64,13 +64,13 @@
 ```
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|400 Bad Request|실패|
-|401 Unauthorized|실패|
-|403 Forbidden|실패|
-|409 CONFLICT|실패|
+|상태 코드|
+|---|
+|200 OK|
+|400 Bad Request|
+|401 Unauthorized|
+|403 Forbidden|
+|409 Conflict|
 
 ```
 {
@@ -93,12 +93,12 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
-|403 Forbidden|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|403 Forbidden|
+|404 Not Found|
 
 ```
 레저/티켓 일정 삭제 완료
