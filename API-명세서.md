@@ -69,3 +69,36 @@
     }
 }
 ```
+
+# 로그인
+
+**Request**
+- Method : POST
+- URL : /users/login
+- Content-Type : application/json
+- Authorization : -
+
+|필드명|타입|필수 여부|설명|
+|---|---|---|---|
+|email|String|Y|이메일|
+|password|String|Y|비밀번호|
+
+```
+{
+  "email": "user2@naver.com",
+  "password": "User123@"
+}
+```
+
+**Response**
+- 상태코드 : 200 OK, 400 Bad Request
+```
+{
+    "message": "로그인 완료",
+    "data": {
+        "tokenAuthScheme": "Bearer",
+        "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMkBuYXZlci5jb20iLCJpYXQiOjE3Mzk1MTE3MjIsImV4cCI6MTczOTUxMjYyMiwicm9sZSI6IlVTRVIifQ.NtDvMJgX2NY9xCs3R-cMCcnOW-jmg-SUrCP3YBTUu8U",
+        "refreshToken": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMkBuYXZlci5jb20iLCJpYXQiOjE3Mzk1MTE3MjIsImV4cCI6MTc0MDExNjUyMn0.onZ42GoPiSBq9O2jcV1DE7fUclv50XhIyFwmwLQRgxw"
+    }
+}
+```
