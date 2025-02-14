@@ -1,7 +1,7 @@
-👉 [API 명세서_사용자](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%82%AC%EC%9A%A9%EC%9E%90)
+👉 [사용자](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%82%AC%EC%9A%A9%EC%9E%90)
 
-👉 [API 명세서_협력 업체](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%ED%98%91%EB%A0%A5-%EC%97%85%EC%B2%B4)
+👉 [협력 업체](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%ED%98%91%EB%A0%A5-%EC%97%85%EC%B2%B4)
 
-👉 [API 명세서_상품](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%83%81%ED%92%88)
+👉 [레저/티켓 상품](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%83%81%ED%92%88)
 
-👉 [API 명세서_일정](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%9D%BC%EC%A0%95)
+👉 [레저/티켓 일정](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%9D%BC%EC%A0%95)
