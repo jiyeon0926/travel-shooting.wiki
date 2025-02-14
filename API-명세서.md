@@ -7,3 +7,19 @@
 👉 [레저/티켓 일정](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%9D%BC%EC%A0%95)
 
 👉 [레저/티켓 예약](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%98%88%EC%95%BD)
+
+👉 [결제]()
+
+👉 [포스터]()
+
+👉 [댓글]()
+
+👉 [좋아요]()
+
+👉 [신고]()
+
+👉 [맛집]()
+
+👉 [장소]()
+
+👉 [알림]()
