@@ -213,7 +213,6 @@
 |401 Unauthorized|실패|
 |403 Forbidden|실패|
 |404 Not Found|실패|
-|409 CONFLICT|실패|
 
 ```
 레저/티켓 삭제 완료
