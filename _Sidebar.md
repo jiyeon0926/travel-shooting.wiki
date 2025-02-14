@@ -6,4 +6,6 @@
         <li><a href="https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%9D%BC%EC%A0%95"> 레저/티켓 일정</a></li>
         <li><a href=""> 예약</a></li>
         <li><a href=""> 결제</a></li>
+        <li><a href=""> 포스터</a></li>
+        <li><a href=""> 댓글</a></li>
     </ul>
