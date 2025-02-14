@@ -148,3 +148,22 @@
     }
 }
 ```
+
+# 업체 삭제
+
+## Request
+- Method : DELETE
+- URL : /partners/companies/{companyId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+
+```
+업체 삭제 완료
+```
