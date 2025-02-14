@@ -184,3 +184,20 @@
 ```
 
 # 포스터 삭제
+
+## Request
+- Method : DELETE
+- URL : /posters/{posterId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+
+```
+포스터 삭제 완료
+```
