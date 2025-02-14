@@ -201,7 +201,7 @@
 # 상품 삭제
 
 ## Request
-- Method : GET
+- Method : DELETE
 - URL : /partners/companies/{companyId}/products/{productId}
 - Content-Type : -
 - Authorization : accessToken
