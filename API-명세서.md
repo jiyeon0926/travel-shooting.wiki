@@ -16,7 +16,7 @@
 
 👉 [좋아요](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%A2%8B%EC%95%84%EC%9A%94)
 
-👉 [신고]()
+👉 [신고](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EC%8B%A0%EA%B3%A0)
 
 👉 [맛집](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EB%A7%9B%EC%A7%91)
 
