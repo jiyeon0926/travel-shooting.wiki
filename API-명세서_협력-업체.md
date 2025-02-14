@@ -41,3 +41,43 @@
     }
 }
 ```
+
+# 업체 수정
+
+## Request
+- Method : PATCH
+- URL : /admins/companies/{companyId}
+- Content-Type : application/json
+- Authorization : accessToken
+
+|필드명|타입|필수 여부|설명|
+|---|---|---|---|
+|description|String|Y|업체 설명|
+
+```
+{
+    "description": "개발자 체험"
+}
+```
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 Ok|성공|
+|400 Bad Request|실패|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+
+```
+{
+    "message": "업체 수정 완료",
+    "data": {
+        "id": 1,
+        "userId": 1,
+        "name": "스파르타 컴퍼니",
+        "description": "개발자 체험",
+        "createdAt": "2025-02-14 15:32",
+        "updatedAt": "2025-02-14 15:32"
+    }
+}
+```
