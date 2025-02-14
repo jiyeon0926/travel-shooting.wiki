@@ -122,7 +122,7 @@
 - Method : POST
 - URL : /users/logout
 - Content-Type : -
-- Authorization : accessToken 필요
+- Authorization : accessToken
 
 ## Response
 |상태 코드|응답|
