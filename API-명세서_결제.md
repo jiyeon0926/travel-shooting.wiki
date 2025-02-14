@@ -90,3 +90,35 @@
     }
 }
 ```
+
+# 결제 취소
+
+## Request
+- Method : POST
+- URL : /payments/{paymentId}/cancel
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|400 Bad Request|실패|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+
+```
+{
+    "message": "결제 취소 완료",
+    "data": {
+        "status": "PART_CANCEL_PAYMENT",
+        "reservationId": "1",
+        "userId": "4",
+        "type": "MONEY",
+        "productName": "백엔드 직무 체험",
+        "headCount": 3,
+        "cancelPrice": 27000,
+        "canceledAt": "2025-02-14T20:42:45"
+    }
+}
+```
