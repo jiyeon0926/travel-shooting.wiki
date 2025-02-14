@@ -11,6 +11,6 @@
         <li><a href=""> 좋아요</a></li>
         <li><a href=""> 신고</a></li>
         <li><a href=""> 맛집</a></li>
-        <li><a href=""> 장소</a></li>
+        <li><a href=""> 장소 검색</a></li>
         <li><a href=""> 알림</a></li>
     </ol>
