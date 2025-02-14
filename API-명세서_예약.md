@@ -26,10 +26,90 @@
 |201 Created|성공|
 |400 Bad Request|실패|
 |401 Unauthorized|실패|
+|404 Not Found|실패|
 
 ```
 {
     "message": "레저/티켓 예약 신청 완료",
+    "data": {
+        "id": 1,
+        "userId": 4,
+        "productId": 1,
+        "partId": 1,
+        "reservationDate": "2025-02-15",
+        "headCount": 3,
+        "totalPrice": 90000,
+        "status": "PENDING",
+        "createdAt": "2025-02-14 19:28",
+        "updatedAt": "2025-02-14 19:28"
+    }
+}
+```
+
+# 사용자 예약 전체 조회
+
+## Request
+- Method : GET
+- URL : /products/{productId}/reservations
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+
+```
+{
+    "message": "레저/티켓 예약 전체 조회 완료",
+    "data": [
+        {
+            "id": 1,
+            "userId": 4,
+            "productId": 1,
+            "partId": 1,
+            "reservationDate": "2025-02-15",
+            "headCount": 3,
+            "totalPrice": 90000,
+            "status": "PENDING",
+            "createdAt": "2025-02-14 19:28",
+            "updatedAt": "2025-02-14 19:28"
+        },
+        {
+            "id": 2,
+            "userId": 4,
+            "productId": 1,
+            "partId": 1,
+            "reservationDate": "2025-02-16",
+            "headCount": 3,
+            "totalPrice": 90000,
+            "status": "PENDING",
+            "createdAt": "2025-02-14 19:31",
+            "updatedAt": "2025-02-14 19:31"
+        }
+    ]
+}
+```
+
+# 사용자 예약 단건 조회
+
+## Request
+- Method : GET
+- URL : /products/{productId}/reservations/{reservationId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+
+```
+{
+    "message": "레저/티켓 예약 단 건 조회 완료",
     "data": {
         "id": 1,
         "userId": 4,
