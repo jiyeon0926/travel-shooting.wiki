@@ -21,12 +21,12 @@
 ```
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|201 Created|성공|
-|400 Bad Request|실패|
-|401 Unauthorized|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|201 Created|
+|400 Bad Request|
+|401 Unauthorized|
+|404 Not Found|
 
 ```
 {
@@ -55,10 +55,10 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
 
 ```
 {
@@ -101,11 +101,11 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|404 Not Found|
 
 ```
 {
@@ -134,11 +134,11 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|404 Not Found|
 
 ```
 레저/티켓 예약 취소 완료
@@ -163,12 +163,12 @@
 ```
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|400 Bad Request|실패|
-|401 Unauthorized|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|200 OK|
+|400 Bad Request|
+|401 Unauthorized|
+|404 Not Found|
 
 ```
 {
@@ -197,10 +197,10 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
 
 ```
 {
@@ -231,11 +231,11 @@
 - Authorization : accessToken
 
 ## Response
-|상태 코드|응답|
-|---|---|
-|200 OK|성공|
-|401 Unauthorized|실패|
-|404 Not Found|실패|
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|404 Not Found|
 
 ```
 {
