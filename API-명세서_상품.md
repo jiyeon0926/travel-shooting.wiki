@@ -120,13 +120,26 @@
         "companyId": 1,
         "name": "백엔드 직무 체험",
         "description": "백엔드 직무 체험",
-        "price": 20000,
+        "price": 30000,
         "address": "서울 종로구 효자로 33",
-        "saleStartAt": "2025-01-30",
+        "saleStartAt": "2025-02-14",
         "saleEndAt": "2025-02-28",
         "createdAt": "2025-02-14T16:21:32.629442",
-        "updatedAt": "2025-02-14T16:21:32.629442",
-        "parts": []
+        "updatedAt": "2025-02-14T16:42:53.435642",
+        "parts": [
+            {
+                "id": 1,
+                "openAt": "14:00:00",
+                "closeAt": "16:00:00",
+                "maxQuantity": 10
+            },
+            {
+                "id": 3,
+                "openAt": "15:00:00",
+                "closeAt": "17:00:00",
+                "maxQuantity": 10
+            }
+        ]
     }
 }
 ```
