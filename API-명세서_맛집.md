@@ -1,0 +1,61 @@
+# 경기도 맛집 저장
+
+## Request
+- Method : POST
+- URL : /restaurants/regions/gyeonggi?page={page}&size={size}
+- Content-Type : -
+- Authorization : -
+
+## Response
+|상태 코드|응답|
+|---|---|
+|201 Created|성공|
+
+```
+{
+    "message": "경기도 맛집 정보 저장 완료",
+    "data": [
+        {
+            "id": 124,
+            "region": "경기도",
+            "city": "부천시",
+            "placeName": "명가추어탕",
+            "addressName": "경기도 부천시 원종동 291-1번지",
+            "roadAddressName": "경기도 부천시 원종로86번길 7",
+            "phone": "032-678-1314",
+            "longitude": "126.8097303",
+            "latitude": "37.52380397"
+        },
+        {
+            "id": 125,
+            "region": "경기도",
+            "city": "부천시",
+            "placeName": "송도 숯불장어",
+            "addressName": "경기도 부천시 상동 534-9번지",
+            "roadAddressName": "경기도 부천시 길주로 81",
+            "phone": "032-221-0505",
+            "longitude": "126.7515325",
+            "latitude": "37.50633295"
+        }
+    ]
+}
+```
+
+# 맛집 검색
+
+## Request
+- Method : GET
+- URL : /restaurants/search
+- Content-Type : -
+- Authorization : -
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+
+```
+
+```
+
+# 맛집 대표 이미지 저장
