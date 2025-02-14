@@ -1,6 +1,6 @@
 # 사용자 회원가입
 
-**Request**
+## Request
 - Method : POST
 - URL : /users/signup
 - Content-Type : multipart/form-data
@@ -19,7 +19,7 @@
 }
 ```
 
-**Response**
+## Response
 |상태 코드|응답|
 |---|---|
 |201 Created|성공|
@@ -40,7 +40,7 @@
 
 # 관리자 회원가입
 
-**Request**
+## Request
 - Method : POST
 - URL : /admins
 - Content-Type : multipart/form-data
@@ -59,7 +59,7 @@
 }
 ```
 
-**Response**
+## Response
 |상태 코드|응답|
 |---|---|
 |201 Created|성공|
@@ -80,7 +80,7 @@
 
 # 로그인
 
-**Request**
+## Request
 - Method : POST
 - URL : /users/login
 - Content-Type : application/json
@@ -98,7 +98,7 @@
 }
 ```
 
-**Response**
+## Response
 |상태 코드|응답|
 |---|---|
 |200 OK|성공|
@@ -118,13 +118,13 @@
 
 # 로그아웃
 
-**Request**
+## Request
 - Method : POST
 - URL : /users/logout
 - Content-Type : -
 - Authorization : accessToken 필요
 
-**Response**
+## Response
 |상태 코드|응답|
 |---|---|
 |200 OK|성공|
