@@ -124,3 +124,22 @@
     }
 }
 ```
+
+# 사용자 예약 취소
+
+## Request
+- Method : DELETE
+- URL : /products/{productId}/reservations/{reservationId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|401 Unauthorized|실패|
+|404 Not Found|실패|
+
+```
+레저/티켓 예약 취소 완료
+```
