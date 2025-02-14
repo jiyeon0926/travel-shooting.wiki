@@ -10,7 +10,7 @@
 
 👉 [결제](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%EA%B2%B0%EC%A0%9C)
 
-👉 [포스터]()
+👉 [포스터](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C_%ED%8F%AC%EC%8A%A4%ED%84%B0)
 
 👉 [댓글]()
 
