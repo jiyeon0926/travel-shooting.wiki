@@ -133,3 +133,34 @@
 ```
 로그아웃 되었습니다.
 ```
+
+# 비밀번호 변경
+
+## Request
+- Method : PUT
+- URL : /users/{userId}/password
+- Content-Type : application/json
+- Authorization : accessToken
+
+|필드명|타입|필수 여부|설명|
+|---|---|---|---|
+|oldPassword|String|Y|기존 비밀번호|
+|newPassword|String|Y|새 비밀번호|
+
+```
+{
+    "oldPassword": "User123@",
+    "newPassword": "User124@"
+}
+```
+
+## Response
+|상태 코드|응답|
+|---|---|
+|200 OK|성공|
+|400 Bad Request|실패|
+|401 Unauthorized|실패|
+
+```
+비밀번호 변경 완료
+```
