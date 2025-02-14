@@ -8,4 +8,9 @@
         <li><a href=""> 결제</a></li>
         <li><a href=""> 포스터</a></li>
         <li><a href=""> 댓글</a></li>
+        <li><a href=""> 좋아요</a></li>
+        <li><a href=""> 신고</a></li>
+        <li><a href=""> 맛집</a></li>
+        <li><a href=""> 장소</a></li>
+        <li><a href=""> 알림</a></li>
     </ol>
