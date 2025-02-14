@@ -98,6 +98,7 @@
 |200 OK|성공|
 |401 Unauthorized|실패|
 |403 Forbidden|실패|
+|404 Not Found|실패|
 
 ```
 레저/티켓 일정 삭제 완료
