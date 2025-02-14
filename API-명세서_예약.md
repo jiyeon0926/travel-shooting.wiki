@@ -1,4 +1,4 @@
-# 사용자 예약 신청
+# 예약 신청
 
 ## Request
 - Method : POST
@@ -125,7 +125,7 @@
 }
 ```
 
-# 사용자 예약 취소
+# 예약 취소
 
 ## Request
 - Method : DELETE
