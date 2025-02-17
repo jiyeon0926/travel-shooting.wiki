@@ -217,3 +217,45 @@
 ```
 레저/티켓 삭제 완료
 ```
+
+# 상품 이미지 저장
+
+## Request
+- Method : POST
+- URL : /leisure/{leisureId}/attachments
+- Content-Type : multipart/form-data
+- Authorization : accessToken
+
+|필드명|타입|필수 여부|설명|
+|---|---|---|---|
+|files|File|Y|상품 이미지|
+
+## Response
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|404 Not Found|
+
+```
+{
+    "message": "파일 업로드 완료",
+    "data": [
+        {
+            "id": 1,
+            "fileName": "6_(ESH) 관계기관 점검관리_등록 화면 관계법령 기준 정보 수정 위치 통보 요청.xlsx_240514.zip",
+            "url": "https://travel-shooting-bucket.s3.ap-northeast-2.amazonaws.com/ec751019-dd21-46cc-9c14-ba6732e08daa_6_%28ESH%29%20%EA%B4%80%EA%B3%84%EA%B8%B0%EA%B4%80%20%EC%A0%90%EA%B2%80%EA%B4%80%EB%A6%AC_%EB%93%B1%EB%A1%9D%20%ED%99%94%EB%A9%B4%20%EA%B4%80%EA%B3%84%EB%B2%95%EB%A0%B9%20%EA%B8%B0%EC%A4%80%20%EC%A0%95%EB%B3%B4%20%EC%88%98%EC%A0%95%20%EC%9C%84%EC%B9%98%20%ED%86%B5%EB%B3%B4%20%EC%9A%94%EC%B2%AD.xlsx_240514.zip"
+        },
+        {
+            "id": 2,
+            "fileName": "6_123_240514.zip",
+            "url": "https://travel-shooting-bucket.s3.ap-northeast-2.amazonaws.com/9fc1f236-3cb5-4ce2-9106-a7dcf261b209_6_123_240514.zip"
+        },
+        {
+            "id": 3,
+            "fileName": "6_리포트 화면 개발.txt_240514.zip",
+            "url": "https://travel-shooting-bucket.s3.ap-northeast-2.amazonaws.com/b090217b-429d-41ba-9283-debfea3504a6_6_%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%ED%99%94%EB%A9%B4%20%EA%B0%9C%EB%B0%9C.txt_240514.zip"
+        }
+    ]
+}
+```
