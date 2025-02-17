@@ -210,3 +210,64 @@
 ```
 포스터 삭제 완료
 ```
+
+# 포스터 이미지 저장
+
+## Request
+- Method : POST
+- URL : /posters/{posterId}/attachments
+- Content-Type : multipart/form-data
+- Authorization : accessToken
+
+|필드명|타입|필수 여부|설명|
+|---|---|---|---|
+|files|File|Y|포스터 파일 업로드|
+
+## Response
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
+|404 Not Found|
+
+```
+{
+    "message": "파일 업로드 완료",
+    "data": [
+        {
+            "id": 1,
+            "fileName": "운영 데이터를 개발로 가져오는 방법.txt",
+            "url": "https://travel-shooting-bucket.s3.ap-northeast-2.amazonaws.com/b7d1c4d6-91ec-4065-bfd7-36ae898bd710_%EC%9A%B4%EC%98%81%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC%20%EA%B0%9C%EB%B0%9C%EB%A1%9C%20%EA%B0%80%EC%A0%B8%EC%98%A4%EB%8A%94%20%EB%B0%A9%EB%B2%95.txt"
+        }
+    ]
+}
+```
+
+# 포스터 이미지 삭제
+
+## Request
+- Method : DELETE
+- URL : /posters/{posterId}/attachments/{attachmentId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|
+|---|
+|204 No Content|
+|401 Unauthorized|
+|404 Not Found|
+
+# 포스터 파일 조회
+
+## Request
+- Method : GET
+- URL : /posters/{posterId}/attachments
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|
+|---|
+|200 OK|
+|401 Unauthorized|
