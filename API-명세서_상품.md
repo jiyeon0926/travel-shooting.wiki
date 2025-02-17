@@ -259,3 +259,18 @@
     ]
 }
 ```
+
+# 상품 이미지 삭제
+
+## Request
+- Method : DELETE
+- URL : /leisure/{leisureId}/attachments/{attachmentId}
+- Content-Type : -
+- Authorization : accessToken
+
+## Response
+|상태 코드|
+|---|
+|204 No Content|
+|401 Unauthorized|
+|404 Not Found|
