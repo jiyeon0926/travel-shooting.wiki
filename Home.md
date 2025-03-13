@@ -1,4 +1,4 @@
-👉 [API 명세서](https://github.com/kimdanbin/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+👉 [API 명세서](https://github.com/jiyeon0926/travel-shooting/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 👉 [예약 성능 개선](https://github.com/jiyeon0926/travel-shooting/wiki/%EC%98%88%EC%95%BD-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
 
